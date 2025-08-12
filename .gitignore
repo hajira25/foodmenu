@@ -1,0 +1,33 @@
+# Eclipse-specific
+.settings/
+.project
+.classpath
+
+# Compiled class files
+bin/
+*.class
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# Maven / Gradle (if used later)
+target/
+.mvn/
+.gradle/
+
+# IDE-specific backups
+*.prefs
